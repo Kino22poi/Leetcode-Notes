@@ -23,7 +23,7 @@ class Solution:
             if s[r] in p_set:
                 is_anagrams = True
 
-                # 直接按照 h.key() 比较
+                # 直接按照 h.keys() 比较
                 for i in h:
                     if h[i] != g[i]:
                         is_anagrams = False
